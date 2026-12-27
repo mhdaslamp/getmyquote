@@ -56,16 +56,16 @@ export function RequestsGrid({
               aria-expanded={isFilterOpen}
               aria-controls="category-filter-panel"
               className={cn(
-                'inline-flex items-center gap-2 rounded-md border px-3 py-1.5 text-xs font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-[#046D31]/25',
+                'inline-flex items-center gap-2 rounded-md border px-3 py-1.5 text-xs font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-theme/25',
                 isFilterOpen || selectedCategory !== 'All Categories'
-                  ? 'border-[#046D31] bg-[#EEF9F0] text-[#046D31]'
-                  : 'border-[#E5E7EB] bg-white text-[#17212B] hover:border-[#046D31]/50 hover:bg-[#EEF9F0] hover:text-[#046D31]',
+                  ? 'border-theme bg-theme-soft text-theme'
+                  : 'border-[#E5E7EB] bg-white text-[#17212B] hover:border-theme/50 hover:bg-theme-soft hover:text-theme',
               )}
             >
               <Filter className="h-3.5 w-3.5" />
               <span>Filter</span>
               {selectedCategory !== 'All Categories' && (
-                <span className="rounded bg-[#046D31] px-1.5 py-0.5 text-[10px] font-semibold text-white">
+                <span className="rounded bg-theme px-1.5 py-0.5 text-[10px] font-semibold text-white">
                   {selectedCategory}
                 </span>
               )}
@@ -78,7 +78,7 @@ export function RequestsGrid({
                 <button
                   type="button"
                   onClick={onClearSearch}
-                  className="text-xs font-medium text-[#046D31] hover:underline"
+                  className="text-xs font-medium text-theme hover:underline"
                 >
                   Clear search
                 </button>
@@ -87,7 +87,7 @@ export function RequestsGrid({
                 <button
                   type="button"
                   onClick={() => onCategoryChange('All Categories')}
-                  className="text-xs font-medium text-[#046D31] hover:underline"
+                  className="text-xs font-medium text-theme hover:underline"
                 >
                   Clear filter
                 </button>
@@ -150,8 +150,8 @@ export function RequestsGrid({
 
       {/* Empty State */}
       {!isLoading && !errorMessage && requests.length === 0 && (
-        <div className="flex flex-col items-center justify-center rounded-md border border-[#D4EEDF] bg-[#EEF9F0]/60 px-6 py-12 text-center">
-          <div className="flex h-12 w-12 items-center justify-center rounded-md border border-[#BFE7CA] bg-white text-[#046D31]">
+        <div className="flex flex-col items-center justify-center rounded-md border border-theme-border-soft bg-theme-soft/60 px-6 py-12 text-center">
+          <div className="flex h-12 w-12 items-center justify-center rounded-md border border-theme-border bg-white text-theme">
             <ClipboardList className="h-6 w-6" />
           </div>
           <h3 className="mt-4 text-base font-semibold text-[#17212B]">

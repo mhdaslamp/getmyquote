@@ -192,7 +192,7 @@ export function RequestDetailModal({
                   Location
                 </p>
                 <p className="mt-0.5 inline-flex items-center gap-1 text-sm font-semibold text-[#17212B]">
-                  <MapPin className="h-4 w-4 text-[#046D31]" />
+                  <MapPin className="h-4 w-4 text-theme" />
                   <span>{activeRequest.city}</span>
                 </p>
               </div>
@@ -200,7 +200,7 @@ export function RequestDetailModal({
                 <p className="text-[11px] font-medium uppercase tracking-wider text-[#64748B]">
                   Quotations
                 </p>
-                <p className="mt-0.5 inline-flex items-center gap-1 text-sm font-semibold text-[#046D31]">
+                <p className="mt-0.5 inline-flex items-center gap-1 text-sm font-semibold text-theme">
                   <MessageSquare className="h-4 w-4" />
                   <span>
                     {detail ? detail.quotes.length : activeRequest.quotesCount}{' '}
@@ -232,9 +232,9 @@ export function RequestDetailModal({
             {isProviderMode && (
               <form
                 onSubmit={handleSubmitQuote}
-                className="space-y-3 rounded-md border border-[#BFE7CA] bg-[#EEF9F0]/60 p-4"
+                className="space-y-3 rounded-md border border-theme-border bg-theme-soft/60 p-4"
               >
-                <h4 className="text-sm font-semibold text-[#046D31]">
+                <h4 className="text-sm font-semibold text-theme">
                   Submit Your Quotation
                 </h4>
                 <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
@@ -298,14 +298,14 @@ export function RequestDetailModal({
 
               {isLoading && (
                 <div className="flex items-center justify-center gap-2 rounded-md border border-[#E5E7EB] bg-[#F8FAF9] py-10 text-sm text-[#64748B]">
-                  <Loader2 className="h-4 w-4 animate-spin text-[#046D31]" />
+                  <Loader2 className="h-4 w-4 animate-spin text-theme" />
                   <span>Loading quotations...</span>
                 </div>
               )}
 
               {!isLoading && !errorMessage && detail && detail.quotes.length === 0 && (
-                <div className="rounded-md border border-[#D4EEDF] bg-[#EEF9F0]/60 px-4 py-8 text-center">
-                  <MessageSquare className="mx-auto h-6 w-6 text-[#046D31]" />
+                <div className="rounded-md border border-theme-border-soft bg-theme-soft/60 px-4 py-8 text-center">
+                  <MessageSquare className="mx-auto h-6 w-6 text-theme" />
                   <p className="mt-2 text-sm font-semibold text-[#17212B]">
                     No quotations received yet
                   </p>

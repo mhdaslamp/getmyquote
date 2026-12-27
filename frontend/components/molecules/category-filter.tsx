@@ -72,10 +72,10 @@ export function CategoryFilter({
               disabled={disabled}
               onClick={() => onCategoryChange(category)}
               className={cn(
-                'rounded-md border px-3.5 py-1.5 text-xs font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-[#046D31]/25 disabled:cursor-not-allowed disabled:opacity-60',
+                'rounded-md border px-3.5 py-1.5 text-xs font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-theme/25 disabled:cursor-not-allowed disabled:opacity-60',
                 isActive
-                  ? 'border-[#046D31] bg-[#046D31] text-white shadow-sm'
-                  : 'border-[#E5E7EB] bg-white text-[#17212B] hover:border-[#046D31]/50 hover:bg-[#EEF9F0] hover:text-[#046D31]',
+                  ? 'border-theme bg-theme text-white shadow-sm'
+                  : 'border-[#E5E7EB] bg-white text-[#17212B] hover:border-theme/50 hover:bg-theme-soft hover:text-theme',
               )}
             >
               {category}

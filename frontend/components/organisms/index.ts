@@ -1,5 +1,8 @@
 export { AcceptedQuotesList } from './accepted-quotes-list';
 export { CreateRequestModal } from './create-request-modal';
+export { LandingHero } from './landing-hero';
+export { LandingNavbar } from './landing-navbar';
+export { LandingSections } from './landing-sections';
 export { LoginForm } from './login-form';
 export { RequestDetailModal } from './request-detail-modal';
 export { RequestsGrid } from './requests-grid';

@@ -239,7 +239,7 @@ export function CreateRequestModal({
             labelClassName="inline-flex items-center gap-1.5"
             label={
               <>
-                <MapPin className="h-3.5 w-3.5 text-[#046D31]" />
+                <MapPin className="h-3.5 w-3.5 text-theme" />
                 <span>City (UAE)</span>
               </>
             }
@@ -284,8 +284,8 @@ export function CreateRequestModal({
                     className={cn(
                       'rounded-md border px-2.5 py-1 text-xs font-medium transition-colors',
                       isSelected
-                        ? 'border-[#046D31] bg-[#EEF9F0] text-[#046D31]'
-                        : 'border-[#E5E7EB] bg-white text-[#64748B] hover:border-[#046D31]/40 hover:text-[#046D31]',
+                        ? 'border-theme bg-theme-soft text-theme'
+                        : 'border-[#E5E7EB] bg-white text-[#64748B] hover:border-theme/40 hover:text-theme',
                     )}
                   >
                     {uaeCity}

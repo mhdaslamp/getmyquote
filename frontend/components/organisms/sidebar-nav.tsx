@@ -117,8 +117,8 @@ export function SidebarNav({
               className={cn(
                 'flex items-center gap-3 rounded-md px-4 py-3 text-sm font-medium transition-colors',
                 activeSection === 'dashboard'
-                  ? 'bg-[#046D31] text-white shadow-sm'
-                  : 'text-[#64748B] hover:bg-[#EEF9F0] hover:text-[#046D31]',
+                  ? 'bg-theme text-white shadow-sm'
+                  : 'text-[#64748B] hover:bg-theme-soft hover:text-theme',
               )}
             >
               <LayoutDashboard className="h-4 w-4 shrink-0" />
@@ -131,8 +131,8 @@ export function SidebarNav({
               className={cn(
                 'flex items-center gap-3 rounded-md px-4 py-3 text-sm font-medium transition-colors',
                 activeSection === 'requests'
-                  ? 'bg-[#046D31] text-white shadow-sm'
-                  : 'text-[#64748B] hover:bg-[#EEF9F0] hover:text-[#046D31]',
+                  ? 'bg-theme text-white shadow-sm'
+                  : 'text-[#64748B] hover:bg-theme-soft hover:text-theme',
               )}
             >
               <ClipboardList className="h-4 w-4 shrink-0" />
@@ -145,8 +145,8 @@ export function SidebarNav({
               className={cn(
                 'flex items-center gap-3 rounded-md px-4 py-3 text-sm font-medium transition-colors',
                 activeSection === 'accepted-quotes'
-                  ? 'bg-[#046D31] text-white shadow-sm'
-                  : 'text-[#64748B] hover:bg-[#EEF9F0] hover:text-[#046D31]',
+                  ? 'bg-theme text-white shadow-sm'
+                  : 'text-[#64748B] hover:bg-theme-soft hover:text-theme',
               )}
             >
               <CheckCircle2 className="h-4 w-4 shrink-0" />
@@ -167,8 +167,8 @@ export function SidebarNav({
                 aria-label="Toggle Service Provider mode"
                 onClick={() => onProviderModeChange(!isProviderMode)}
                 className={cn(
-                  'relative inline-flex h-5 w-9 shrink-0 cursor-pointer items-center rounded-full transition-colors focus:outline-none focus:ring-2 focus:ring-[#046D31]/30',
-                  isProviderMode ? 'bg-[#046D31]' : 'bg-[#CBD5E1]',
+                  'relative inline-flex h-5 w-9 shrink-0 cursor-pointer items-center rounded-full transition-colors focus:outline-none focus:ring-2 focus:ring-theme/30',
+                  isProviderMode ? 'bg-theme' : 'bg-[#CBD5E1]',
                 )}
               >
                 <span
@@ -200,7 +200,7 @@ export function SidebarNav({
             ) : (
               <Link
                 href="/login"
-                className="flex w-full items-center gap-3 rounded-md px-4 py-2.5 text-left text-sm font-medium text-[#046D31] transition-colors hover:bg-[#EEF9F0]"
+                className="flex w-full items-center gap-3 rounded-md px-4 py-2.5 text-left text-sm font-medium text-theme transition-colors hover:bg-theme-soft"
               >
                 <LogIn className="h-4 w-4 shrink-0" />
                 <span>Sign In</span>
@@ -231,8 +231,8 @@ export function SidebarNav({
               className={cn(
                 'inline-flex h-9 items-center gap-1.5 rounded-full border px-2.5 text-xs font-medium transition-colors',
                 isProviderMode
-                  ? 'border-[#046D31] bg-[#046D31] text-white'
-                  : 'border-[#E5E7EB] bg-white text-[#64748B] hover:bg-[#EEF9F0] hover:text-[#046D31]',
+                  ? 'border-theme bg-theme text-white'
+                  : 'border-[#E5E7EB] bg-white text-[#64748B] hover:bg-theme-soft hover:text-theme',
               )}
             >
               <span>Provider</span>
@@ -246,8 +246,8 @@ export function SidebarNav({
               className={cn(
                 'inline-flex h-9 w-9 items-center justify-center rounded-full border transition-colors',
                 mobileSearchOpen || searchQuery
-                  ? 'border-[#046D31] bg-[#EEF9F0] text-[#046D31]'
-                  : 'border-[#E5E7EB] bg-white text-[#17212B] hover:bg-[#EEF9F0] hover:text-[#046D31]',
+                  ? 'border-theme bg-theme-soft text-theme'
+                  : 'border-[#E5E7EB] bg-white text-[#17212B] hover:bg-theme-soft hover:text-theme',
               )}
             >
               <Search className="h-4 w-4" />
@@ -258,7 +258,7 @@ export function SidebarNav({
               onClick={onRefreshClick}
               disabled={isLoading}
               aria-label="Refresh service requests"
-              className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#E5E7EB] bg-white text-[#17212B] transition-colors hover:bg-[#EEF9F0] hover:text-[#046D31] disabled:opacity-60"
+              className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#E5E7EB] bg-white text-[#17212B] transition-colors hover:bg-theme-soft hover:text-theme disabled:opacity-60"
             >
               <RefreshCw
                 className={cn('h-4 w-4', isLoading && 'animate-spin')}
@@ -280,7 +280,7 @@ export function SidebarNav({
                 href="/login"
                 aria-label="Sign in"
                 title="Sign In"
-                className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#E5E7EB] bg-white text-[#046D31] transition-colors hover:bg-[#EEF9F0]"
+                className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#E5E7EB] bg-white text-theme transition-colors hover:bg-theme-soft"
               >
                 <LogIn className="h-4 w-4" />
               </Link>
@@ -313,8 +313,8 @@ export function SidebarNav({
             className={cn(
               'flex h-11 items-center justify-center rounded-full text-sm font-medium transition-all duration-200',
               activeSection === 'dashboard'
-                ? 'gap-2 bg-[#046D31] px-4 text-white shadow-sm'
-                : 'w-11 bg-white text-[#17212B] shadow-sm hover:bg-[#EEF9F0] hover:text-[#046D31]',
+                ? 'gap-2 bg-theme px-4 text-white shadow-sm'
+                : 'w-11 bg-white text-[#17212B] shadow-sm hover:bg-theme-soft hover:text-theme',
             )}
           >
             <LayoutDashboard className="h-5 w-5 shrink-0" />
@@ -328,8 +328,8 @@ export function SidebarNav({
             className={cn(
               'flex h-11 items-center justify-center rounded-full text-sm font-medium transition-all duration-200',
               activeSection === 'requests'
-                ? 'gap-2 bg-[#046D31] px-4 text-white shadow-sm'
-                : 'w-11 bg-white text-[#17212B] shadow-sm hover:bg-[#EEF9F0] hover:text-[#046D31]',
+                ? 'gap-2 bg-theme px-4 text-white shadow-sm'
+                : 'w-11 bg-white text-[#17212B] shadow-sm hover:bg-theme-soft hover:text-theme',
             )}
           >
             <ClipboardList className="h-5 w-5 shrink-0" />
@@ -343,8 +343,8 @@ export function SidebarNav({
             className={cn(
               'flex h-11 items-center justify-center rounded-full text-sm font-medium transition-all duration-200',
               activeSection === 'accepted-quotes'
-                ? 'gap-2 bg-[#046D31] px-4 text-white shadow-sm'
-                : 'w-11 bg-white text-[#17212B] shadow-sm hover:bg-[#EEF9F0] hover:text-[#046D31]',
+                ? 'gap-2 bg-theme px-4 text-white shadow-sm'
+                : 'w-11 bg-white text-[#17212B] shadow-sm hover:bg-theme-soft hover:text-theme',
             )}
           >
             <CheckCircle2 className="h-5 w-5 shrink-0" />
@@ -356,7 +356,7 @@ export function SidebarNav({
             onClick={onAddRequestClick}
             aria-label="Add Request"
             className={cn(
-              'flex h-11 w-11 items-center justify-center rounded-full bg-white text-[#046D31] shadow-sm transition-colors hover:bg-[#EEF9F0]',
+              'flex h-11 w-11 items-center justify-center rounded-full bg-white text-theme shadow-sm transition-colors hover:bg-theme-soft',
               isProviderMode && 'hidden',
             )}
           >

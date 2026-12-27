@@ -52,6 +52,14 @@ const config = {
           border: "#E5E7EB",
           surface: "#F8FAF9",
         },
+        theme: {
+          DEFAULT: "hsl(var(--brand) / <alpha-value>)",
+          hover: "hsl(var(--brand-hover) / <alpha-value>)",
+          soft: "hsl(var(--brand-soft) / <alpha-value>)",
+          mint: "hsl(var(--brand-mint) / <alpha-value>)",
+          border: "hsl(var(--brand-border) / <alpha-value>)",
+          "border-soft": "hsl(var(--brand-border-soft) / <alpha-value>)",
+        },
       },
       borderRadius: {
         lg: "var(--radius)",

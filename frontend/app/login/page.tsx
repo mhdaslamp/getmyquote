@@ -26,7 +26,7 @@ export default function LoginPage() {
     void fetchCurrentUser(token)
       .then(() => {
         if (!cancelled) {
-          router.replace('/');
+          router.replace('/dashboard');
         }
       })
       .catch(() => {
@@ -43,7 +43,7 @@ export default function LoginPage() {
       title="GetMyQuote"
       subtitle="UAE B2B service requests & verified quotations."
     >
-      <LoginForm onSuccess={() => router.push('/')} />
+      <LoginForm onSuccess={() => router.push('/dashboard')} />
     </AuthTemplate>
   );
 }

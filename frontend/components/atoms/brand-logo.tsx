@@ -22,7 +22,7 @@ export function BrandLogo({
       {showIcon && (
         <div
           className={cn(
-            'flex shrink-0 items-center justify-center rounded-lg bg-[#046D31] text-white shadow-sm',
+            'flex shrink-0 items-center justify-center rounded-lg bg-theme text-white shadow-sm',
             size === 'sm' && 'h-8 w-8',
             size === 'md' && 'h-9 w-9',
             size === 'lg' && 'h-10 w-10',
@@ -47,10 +47,10 @@ export function BrandLogo({
             size === 'lg' && 'text-3xl font-extrabold sm:text-4xl',
           )}
         >
-          GetMy<span className="text-[#046D31]">Quote</span>
+          GetMy<span className="text-theme">Quote</span>
         </span>
         {showUaeBadge && (
-          <span className="rounded-full border border-[#BFE7CA] bg-[#EEF9F0] px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-[#046D31]">
+          <span className="rounded-full border border-theme-border bg-theme-soft px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-theme">
             UAE
           </span>
         )}

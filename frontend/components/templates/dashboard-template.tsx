@@ -33,7 +33,7 @@ export function DashboardTemplate({
             <footer className="mt-12 border-t border-[#E5E7EB] bg-[#F8FAF9] pb-20 md:pb-0">
               <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-2 px-4 py-6 text-xs text-[#64748B] sm:flex-row sm:px-6 lg:px-8">
                 <p className="font-medium text-[#17212B]">
-                  GetMy<span className="text-[#046D31]">Quote</span> — B2B
+                  GetMy<span className="text-theme">Quote</span> — B2B
                   Request a Quote Platform
                 </p>
                 <p>Serving businesses across all seven Emirates in the UAE</p>

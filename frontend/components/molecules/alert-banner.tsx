@@ -24,10 +24,10 @@ export function AlertBanner({
       <div
         role="status"
         aria-live="polite"
-        className="flex items-center justify-between gap-3 rounded-md border border-[#BFE7CA] bg-[#ECFBF2] px-4 py-3 text-sm text-[#046D31]"
+        className="flex items-center justify-between gap-3 rounded-md border border-theme-border bg-theme-mint px-4 py-3 text-sm text-theme"
       >
         <div className="flex items-center gap-2.5">
-          <CheckCircle2 className="h-5 w-5 shrink-0 text-[#046D31]" />
+          <CheckCircle2 className="h-5 w-5 shrink-0 text-theme" />
           <span className="font-medium">{message}</span>
         </div>
         {onDismiss && (
@@ -35,7 +35,7 @@ export function AlertBanner({
             type="button"
             aria-label="Dismiss notification"
             onClick={onDismiss}
-            className="rounded-md p-1 text-[#046D31] hover:bg-[#EEF9F0]"
+            className="rounded-md p-1 text-theme hover:bg-theme-soft"
           >
             <X className="h-4 w-4" />
           </button>

@@ -24,6 +24,29 @@
     --input: 220 13% 91%;
     --ring: 146 93% 22%;
     --radius: 0.625rem;
+
+    --brand: 146 93% 22%;
+    --brand-hover: 149 76% 24%;
+    --brand-soft: 131 52% 95%;
+    --brand-mint: 144 69% 95%;
+    --brand-border: 137 46% 83%;
+    --brand-border-soft: 144 45% 88%;
+  }
+
+  :root[data-theme='provider'] {
+    --primary: 175 84% 26%;
+    --secondary: 171 65% 95%;
+    --secondary-foreground: 175 84% 26%;
+    --accent: 170 68% 94%;
+    --accent-foreground: 176 85% 21%;
+    --ring: 175 84% 26%;
+
+    --brand: 175 84% 26%;
+    --brand-hover: 176 85% 21%;
+    --brand-soft: 171 65% 95%;
+    --brand-mint: 170 68% 94%;
+    --brand-border: 172 52% 81%;
+    --brand-border-soft: 171 48% 87%;
   }
 
   html,

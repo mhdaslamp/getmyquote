@@ -115,7 +115,7 @@ export function LoginForm({ onSuccess }: LoginFormProps) {
                 type="button"
                 onClick={() => setShowPassword((prev) => !prev)}
                 aria-label={showPassword ? 'Hide password' : 'Show password'}
-                className="absolute right-3 top-1/2 -translate-y-1/2 rounded-full p-1.5 text-[#64748B] hover:bg-[#EEF9F0] hover:text-[#046D31]"
+                className="absolute right-3 top-1/2 -translate-y-1/2 rounded-full p-1.5 text-[#64748B] hover:bg-theme-soft hover:text-theme"
               >
                 {showPassword ? (
                   <EyeOff className="h-4 w-4" />
@@ -133,7 +133,7 @@ export function LoginForm({ onSuccess }: LoginFormProps) {
               className="text-xs text-[#64748B]"
             >
               Demo user?{' '}
-              <span className="font-semibold text-[#046D31] underline">
+              <span className="font-semibold text-theme underline">
                 Fill Credentials
               </span>
             </button>

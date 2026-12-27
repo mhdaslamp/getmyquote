@@ -120,6 +120,15 @@ export function RequestsDashboard() {
   }, [router]);
 
   useEffect(() => {
+    document.documentElement.dataset.theme = isProviderMode
+      ? 'provider'
+      : 'buyer';
+    return () => {
+      document.documentElement.dataset.theme = 'buyer';
+    };
+  }, [isProviderMode]);
+
+  useEffect(() => {
     if (!isAuthorized) {
       return;
     }
@@ -188,7 +197,7 @@ export function RequestsDashboard() {
   if (authChecking || !isAuthorized) {
     return (
       <div className="flex min-h-screen flex-col items-center justify-center bg-[#F8FAF9] px-4 text-[#17212B]">
-        <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#046D31] text-white shadow-sm">
+        <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-theme text-white shadow-sm">
           <BriefcaseBusiness className="h-6 w-6 animate-pulse" />
         </div>
         <p className="mt-4 text-sm font-medium text-[#64748B]">

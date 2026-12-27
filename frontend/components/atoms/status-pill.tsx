@@ -22,12 +22,12 @@ export function StatusPill({
       className={cn(
         'inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-xs',
         active
-          ? 'border-[#BFE7CA] bg-[#ECFBF2] font-semibold text-[#046D31]'
+          ? 'border-theme-border bg-theme-mint font-semibold text-theme'
           : 'border-[#E5E7EB] bg-[#F8FAF9] font-medium text-[#64748B]',
         className,
       )}
     >
-      {Icon && <Icon className="h-3.5 w-3.5 shrink-0 text-[#046D31]" />}
+      {Icon && <Icon className="h-3.5 w-3.5 shrink-0 text-theme" />}
       <span>{label}</span>
     </div>
   );

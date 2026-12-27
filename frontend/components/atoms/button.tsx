@@ -4,16 +4,16 @@ import { cva, type VariantProps } from 'class-variance-authority';
 import { cn } from '@/lib/utils';
 
 const buttonVariants = cva(
-  'inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#046D31]/30 focus-visible:ring-offset-1 disabled:pointer-events-none disabled:opacity-50',
+  'inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-theme/30 focus-visible:ring-offset-1 disabled:pointer-events-none disabled:opacity-50',
   {
     variants: {
       variant: {
-        default: 'bg-[#046D31] text-white hover:bg-[#0F6D3E] shadow-sm',
+        default: 'bg-theme text-white hover:bg-theme-hover shadow-sm',
         outline:
-          'border border-[#046D31] bg-white text-[#046D31] hover:bg-[#EEF9F0]',
+          'border border-theme bg-white text-theme hover:bg-theme-soft',
         secondary:
           'border border-[#E5E7EB] bg-white text-[#17212B] hover:bg-[#F8FAF9]',
-        ghost: 'text-[#17212B] hover:bg-[#EEF9F0] hover:text-[#046D31]',
+        ghost: 'text-[#17212B] hover:bg-theme-soft hover:text-theme',
         destructive: 'bg-red-600 text-white hover:bg-red-700',
       },
       size: {

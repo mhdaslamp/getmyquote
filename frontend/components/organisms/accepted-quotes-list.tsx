@@ -168,8 +168,8 @@ export function AcceptedQuotesList({
       )}
 
       {!isLoading && !errorMessage && quotes.length === 0 && (
-        <div className="flex flex-col items-center justify-center rounded-md border border-[#D4EEDF] bg-[#EEF9F0]/60 px-6 py-12 text-center">
-          <div className="flex h-12 w-12 items-center justify-center rounded-md border border-[#BFE7CA] bg-white text-[#046D31]">
+        <div className="flex flex-col items-center justify-center rounded-md border border-theme-border-soft bg-theme-soft/60 px-6 py-12 text-center">
+          <div className="flex h-12 w-12 items-center justify-center rounded-md border border-theme-border bg-white text-theme">
             <CheckCircle2 className="h-6 w-6" />
           </div>
           <h3 className="mt-4 text-base font-semibold text-[#17212B]">
@@ -198,7 +198,7 @@ export function AcceptedQuotesList({
           {quotes.map((quote) => (
             <Card
               key={quote.id}
-              className="flex h-full flex-col justify-between border-[#BFE7CA]/80"
+              className="flex h-full flex-col justify-between border-theme-border/80"
             >
               <CardHeader className="space-y-3 pb-3">
                 <div className="flex flex-wrap items-center justify-between gap-2">
@@ -217,9 +217,9 @@ export function AcceptedQuotesList({
               </CardHeader>
 
               <CardContent className="space-y-4">
-                <div className="grid grid-cols-2 gap-3 rounded-md border border-[#D4EEDF] bg-[#EEF9F0]/60 px-3.5 py-2.5">
+                <div className="grid grid-cols-2 gap-3 rounded-md border border-theme-border-soft bg-theme-soft/60 px-3.5 py-2.5">
                   <div>
-                    <p className="text-[11px] font-medium uppercase tracking-wider text-[#0F6D3E]">
+                    <p className="text-[11px] font-medium uppercase tracking-wider text-theme-hover">
                       Accepted Quote
                     </p>
                     <p className="mt-0.5 text-base font-bold text-[#17212B]">
@@ -243,7 +243,7 @@ export function AcceptedQuotesList({
                 <div className="flex items-center justify-between gap-3 border-t border-[#E5E7EB] pt-3">
                   <div className="flex flex-col gap-1 text-xs text-[#64748B]">
                     <span className="inline-flex items-center gap-1 font-medium text-[#17212B]">
-                      <MapPin className="h-3.5 w-3.5 text-[#046D31]" />
+                      <MapPin className="h-3.5 w-3.5 text-theme" />
                       {quote.request.city}
                     </span>
                     <span className="inline-flex items-center gap-1">
@@ -294,7 +294,7 @@ export function AcceptedQuotesList({
                     onClick={() => void loadMessages(activeChatQuote.id)}
                     disabled={isChatLoading}
                     aria-label="Refresh chat messages"
-                    className="rounded-md p-1.5 text-[#64748B] hover:bg-[#EEF9F0] hover:text-[#046D31]"
+                    className="rounded-md p-1.5 text-[#64748B] hover:bg-theme-soft hover:text-theme"
                   >
                     <RefreshCw
                       className={`h-3.5 w-3.5 ${isChatLoading ? 'animate-spin' : ''}`}
@@ -318,7 +318,7 @@ export function AcceptedQuotesList({
               <div className="mt-1 flex max-h-72 min-h-[12rem] flex-col gap-2.5 overflow-y-auto rounded-md border border-[#E5E7EB] bg-[#F8FAF9] p-3.5">
                 {isChatLoading && (
                   <div className="my-auto flex items-center justify-center gap-2 text-sm text-[#64748B]">
-                    <Loader2 className="h-4 w-4 animate-spin text-[#046D31]" />
+                    <Loader2 className="h-4 w-4 animate-spin text-theme" />
                     <span>Loading messages...</span>
                   </div>
                 )}
@@ -338,7 +338,7 @@ export function AcceptedQuotesList({
                         key={msg.id}
                         className={
                           isMine
-                            ? 'ml-auto max-w-[85%] rounded-md bg-[#046D31] px-3 py-2 text-sm text-white'
+                            ? 'ml-auto max-w-[85%] rounded-md bg-theme px-3 py-2 text-sm text-white'
                             : 'mr-auto max-w-[85%] rounded-md border border-[#E5E7EB] bg-white px-3 py-2 text-sm text-[#17212B]'
                         }
                       >

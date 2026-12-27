@@ -19,9 +19,9 @@ export function RequestCard({ request, onSelect }: RequestCardProps) {
     <button
       type="button"
       onClick={() => onSelect?.(request)}
-      className="group block h-full w-full text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#046D31]/40 rounded-md"
+      className="group block h-full w-full text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-theme/40 rounded-md"
     >
-      <Card className="flex h-full flex-col justify-between transition-all group-hover:border-[#046D31]/60 group-hover:shadow-md">
+      <Card className="flex h-full flex-col justify-between transition-all group-hover:border-theme/60 group-hover:shadow-md">
         <CardHeader className="space-y-3 pb-3">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <Badge>{request.category}</Badge>
@@ -31,7 +31,7 @@ export function RequestCard({ request, onSelect }: RequestCardProps) {
             </span>
           </div>
 
-          <CardTitle className="line-clamp-2 text-base font-semibold leading-snug text-[#17212B] transition-colors group-hover:text-[#046D31]">
+          <CardTitle className="line-clamp-2 text-base font-semibold leading-snug text-[#17212B] transition-colors group-hover:text-theme">
             {request.title}
           </CardTitle>
         </CardHeader>
@@ -48,7 +48,7 @@ export function RequestCard({ request, onSelect }: RequestCardProps) {
 
           <div className="flex items-center justify-between gap-3 border-t border-[#E5E7EB] pt-3 text-sm">
             <div className="flex items-center gap-1.5 text-[#17212B]">
-              <MapPin className="h-4 w-4 shrink-0 text-[#046D31]" />
+              <MapPin className="h-4 w-4 shrink-0 text-theme" />
               <span className="truncate font-medium">{request.city}</span>
             </div>
 

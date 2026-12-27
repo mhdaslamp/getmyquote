@@ -23,7 +23,7 @@ export function QuoteItemCard({
     <div
       className={
         isAccepted
-          ? 'rounded-md border border-[#BFE7CA] bg-[#EEF9F0]/60 p-4'
+          ? 'rounded-md border border-theme-border bg-theme-soft/60 p-4'
           : 'rounded-md border border-[#E5E7EB] bg-white p-4'
       }
     >
