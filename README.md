@@ -2,6 +2,12 @@
 
 A full-stack B2B service request and quotation tracking application inspired by [GetMyServ](https://www.getmyserv.com/), built for businesses operating across the United Arab Emirates.
 
+## Video Walkthrough
+
+- **Demo & Architecture Walkthrough**: [Watch the 3-minute Video Walkthrough](https://drive.google.com/file/d/1JP3sEcqbEJej244MjN78cNcUbqHWGagf/view)
+- **Live Frontend**: https://getmyquote.vercel.app
+- **Live Backend API**: https://getmyquote.onrender.com
+
 ## Overview
 
 GetMyQuote connects UAE businesses seeking professional services with service providers who submit quotations. This application implements the core service request management workflow:
